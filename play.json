@@ -1,7 +1,49 @@
 {
- "readAt": "2026-11-28T20:33:27.912Z",
+ "readAt": "2026-11-28T21:18:31.589Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "FA5RMZ",
+   "at": "2026-11-28T21:17:07.682Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-11-28T21:18:18.504Z",
+     "mode": "host",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "Q97AVF",
+   "at": "2026-11-28T21:16:49.459Z",
+   "end": "2026-11-28T21:17:03.979Z",
+   "secs": 15,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "QZC7UD",
    "at": "2026-11-28T16:39:46.102Z",
@@ -51701,6 +51743,26 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-11-28T21:18:18.809Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-11-28T21:14:45.617Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-11-28T21:14:19.002Z",
+   "step": "landing"
+  },
+  {
+   "t": "2026-11-28T21:11:12.472Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-11-28T21:11:08.325Z",
+   "step": "landing"
+  },
   {
    "t": "2026-11-28T19:18:00.129Z",
    "step": "ask"
