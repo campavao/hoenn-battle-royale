@@ -1,12 +1,12 @@
 {
- "readAt": "2026-11-28T22:33:41.173Z",
+ "readAt": "2026-11-28T23:03:43.806Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "66AEJM",
    "at": "2026-11-28T22:23:43.144Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-11-28T22:51:33.944Z",
+   "secs": 1671,
    "door": "open",
    "mode": "host",
    "humans": 1,
@@ -22,10 +22,9 @@
      "mode": "host",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 1487
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -36760,6 +36759,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-11-28T22:51:07.142Z",
+   "code": "66AEJM",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 4,
+   "longest": 1,
+   "checks": 1487,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-11-28T22:23:14.455Z",
    "code": "464U4B",
