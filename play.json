@@ -1,7 +1,63 @@
 {
- "readAt": "2026-11-28T21:48:37.440Z",
+ "readAt": "2026-11-28T22:33:41.173Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "66AEJM",
+   "at": "2026-11-28T22:23:43.144Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-11-28T22:26:19.735Z",
+     "mode": "host",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "464U4B",
+   "at": "2026-11-28T22:22:33.775Z",
+   "end": "2026-11-28T22:23:14.483Z",
+   "secs": 41,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-11-28T22:22:33.775Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-11-28T22:22:36.801Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "FA5RMZ",
    "at": "2026-11-28T21:17:07.682Z",
@@ -36705,6 +36761,20 @@
  ],
  "jank": [
   {
+   "t": "2026-11-28T22:23:14.455Z",
+   "code": "464U4B",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 37,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-11-28T21:36:48.436Z",
    "code": "FA5RMZ",
    "v": "b49b064",
@@ -51756,6 +51826,26 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-11-28T22:22:37.142Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-11-28T22:22:03.739Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-11-28T22:21:28.770Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-11-28T22:21:21.468Z",
+   "step": "landing"
+  },
+  {
+   "t": "2026-11-28T22:18:49.106Z",
+   "step": "landing"
+  },
   {
    "t": "2026-11-28T21:18:18.809Z",
    "step": "match"
