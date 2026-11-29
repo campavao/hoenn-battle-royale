@@ -1,7 +1,44 @@
 {
- "readAt": "2026-11-29T01:18:57.360Z",
+ "readAt": "2026-11-29T01:33:59.647Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "BAZBCR",
+   "at": "2026-11-29T01:30:21.787Z",
+   "end": "2026-11-29T01:32:37.495Z",
+   "secs": 136,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "9JP2FZ",
+   "at": "2026-11-29T01:30:16.116Z",
+   "end": "2026-11-29T01:30:18.679Z",
+   "secs": 3,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-11-29T01:30:16.116Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "CMWZYA",
    "at": "2026-11-29T00:57:20.036Z",
