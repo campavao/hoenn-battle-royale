@@ -1,12 +1,12 @@
 {
- "readAt": "2026-11-29T10:10:16.271Z",
+ "readAt": "2026-11-29T10:25:19.911Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "DVRT4A",
    "at": "2026-11-29T10:03:05.170Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-11-29T10:23:15.132Z",
+   "secs": 1210,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -27,10 +27,9 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 1175
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -36908,6 +36907,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-11-29T10:22:42.601Z",
+   "code": "DVRT4A",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 2,
+   "longest": 1,
+   "checks": 1174,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-11-29T10:03:02.980Z",
    "code": "EW4Z6D",
