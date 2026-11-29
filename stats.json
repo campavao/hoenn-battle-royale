@@ -1,19 +1,19 @@
 {
-  "at": "2026-11-29T01:47:28.261Z",
+  "at": "2026-11-29T09:52:28.470Z",
   "rooms": 0,
   "roomCap": 40,
   "conns": 0,
   "connCap": 200,
   "peakRooms": 0,
   "peakConns": 1,
-  "matches": 121,
+  "matches": 122,
   "statSeen": 22,
   "statSolo": 1,
-  "world": 0,
+  "world": 1,
   "peakWorld": 4,
   "sent": "1.5KB",
   "lines": 26,
   "deployedAt": "2026-11-24T16:26:19.015Z",
   "deploymentId": "596bbedd-f6ce-4309-9ec6-f4242514e412",
-  "readAt": "2026-11-29T01:49:01.778Z"
+  "readAt": "2026-11-29T09:55:12.652Z"
 }
