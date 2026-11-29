@@ -1,7 +1,28 @@
 {
- "readAt": "2026-11-29T19:31:58.773Z",
+ "readAt": "2026-11-29T20:32:04.698Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "AX77EG",
+   "at": "2026-11-29T20:23:31.429Z",
+   "end": "2026-11-29T20:23:55.103Z",
+   "secs": 24,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-11-29T20:23:31.429Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "ZFGW7B",
    "at": "2026-11-29T19:16:55.058Z",
