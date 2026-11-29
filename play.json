@@ -1,12 +1,12 @@
 {
- "readAt": "2026-11-29T18:46:49.782Z",
+ "readAt": "2026-11-29T19:01:53.123Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "TPMYQN",
    "at": "2026-11-29T18:35:26.109Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-11-29T18:56:22.871Z",
+   "secs": 1257,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -27,10 +27,9 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 1221
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -37028,6 +37027,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-11-29T18:55:49.309Z",
+   "code": "TPMYQN",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 3,
+   "longest": 1,
+   "checks": 1221,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-11-29T18:25:14.213Z",
    "code": "8TYPF3",
