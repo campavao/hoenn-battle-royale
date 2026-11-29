@@ -1,7 +1,38 @@
 {
- "readAt": "2026-11-29T18:01:42.062Z",
+ "readAt": "2026-11-29T18:16:44.896Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "J8HTA3",
+   "at": "2026-11-29T18:16:30.982Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-11-29T18:16:30.982Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-11-29T18:16:33.659Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "FMJ2W2",
    "at": "2026-11-29T17:57:27.006Z",
@@ -52073,6 +52104,34 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-11-29T18:16:34.032Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-11-29T18:16:23.709Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-11-29T18:14:31.080Z",
+   "step": "bad-changed"
+  },
+  {
+   "t": "2026-11-29T18:13:27.178Z",
+   "step": "bad-game"
+  },
+  {
+   "t": "2026-11-29T18:13:12.531Z",
+   "step": "bad-archive"
+  },
+  {
+   "t": "2026-11-29T18:12:49.009Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-11-29T18:12:43.638Z",
+   "step": "landing"
+  },
   {
    "t": "2026-11-29T17:28:26.439Z",
    "step": "landing"
