@@ -1,7 +1,68 @@
 {
- "readAt": "2026-12-02T08:26:21.029Z",
+ "readAt": "2026-12-02T09:11:26.123Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "XCRZJJ",
+   "at": "2026-12-02T09:06:57.529Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-02T09:06:57.529Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-02T09:06:59.017Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "5KT2K5",
+   "at": "2026-12-02T09:04:32.142Z",
+   "end": "2026-12-02T09:06:53.368Z",
+   "secs": 141,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-02T09:04:32.142Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-02T09:04:38.139Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "CVEDM8",
    "at": "2026-12-02T07:47:45.125Z",
@@ -38283,6 +38344,20 @@
  ],
  "jank": [
   {
+   "t": "2026-12-02T09:06:53.368Z",
+   "code": "5KT2K5",
+   "v": "b49b064",
+   "watched": 9,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 134,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-02T08:12:04.245Z",
    "code": "CVEDM8",
    "v": "b49b064",
@@ -53978,6 +54053,26 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-02T09:04:38.477Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-02T09:03:55.390Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-12-02T09:02:08.966Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-02T09:02:05.603Z",
+   "step": "landing"
+  },
+  {
+   "t": "2026-12-02T09:01:48.114Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-02T06:08:36.720Z",
    "step": "ask"
