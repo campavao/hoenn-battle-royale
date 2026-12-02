@@ -1,12 +1,43 @@
 {
- "readAt": "2026-12-02T09:11:26.123Z",
+ "readAt": "2026-12-02T09:26:30.606Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
-   "code": "XCRZJJ",
-   "at": "2026-12-02T09:06:57.529Z",
+   "code": "5Y6GV2",
+   "at": "2026-12-02T09:12:38.392Z",
    "end": null,
    "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-02T09:12:38.392Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-02T09:12:39.944Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "XCRZJJ",
+   "at": "2026-12-02T09:06:57.529Z",
+   "end": "2026-12-02T09:12:35.378Z",
+   "secs": 338,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,7 +61,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -38343,6 +38373,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-02T09:12:35.377Z",
+   "code": "XCRZJJ",
+   "v": "b49b064",
+   "watched": 4,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 336,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-02T09:06:53.368Z",
    "code": "5KT2K5",
