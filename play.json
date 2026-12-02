@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-02T07:56:15.770Z",
+ "readAt": "2026-12-02T08:26:21.029Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "CVEDM8",
    "at": "2026-12-02T07:47:45.125Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-02T08:12:31.390Z",
+   "secs": 1486,
    "door": "open",
    "mode": "host",
    "humans": 1,
@@ -22,10 +22,9 @@
      "mode": "host",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 1448
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -38283,6 +38282,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-02T08:12:04.245Z",
+   "code": "CVEDM8",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 1447,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-02T04:27:25.742Z",
    "code": "5X4K4C",
