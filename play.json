@@ -1,7 +1,68 @@
 {
- "readAt": "2026-12-03T09:40:06.785Z",
+ "readAt": "2026-12-03T13:10:31.392Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "ZKZMN8",
+   "at": "2026-12-03T13:02:22.923Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-03T13:02:22.923Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-03T13:02:25.894Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "BZNGVS",
+   "at": "2026-12-03T12:58:59.176Z",
+   "end": "2026-12-03T13:02:12.640Z",
+   "secs": 193,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-03T12:58:59.176Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-03T12:59:59.320Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "XFMK32",
    "at": "2026-12-03T04:48:09.269Z",
@@ -38578,6 +38639,20 @@
  ],
  "jank": [
   {
+   "t": "2026-12-03T13:02:12.640Z",
+   "code": "BZNGVS",
+   "v": "b49b064",
+   "watched": 4,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 132,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-03T05:04:37.227Z",
    "code": "XFMK32",
    "v": "b49b064",
@@ -54371,6 +54446,22 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-03T13:00:00.753Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-03T12:58:45.904Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-12-03T12:56:09.489Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-03T12:55:43.535Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-03T07:45:40.430Z",
    "step": "ask"
