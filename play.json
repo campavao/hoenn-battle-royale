@@ -1,12 +1,33 @@
 {
- "readAt": "2026-12-03T13:10:31.392Z",
+ "readAt": "2026-12-03T13:25:34.041Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
+   "code": "XSQUGM",
+   "at": "2026-12-03T13:14:47.690Z",
+   "end": "2026-12-03T13:14:51.085Z",
+   "secs": 3,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-03T13:14:47.690Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
    "code": "ZKZMN8",
    "at": "2026-12-03T13:02:22.923Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-03T13:14:45.309Z",
+   "secs": 742,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,7 +51,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -38638,6 +38658,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-03T13:14:45.308Z",
+   "code": "ZKZMN8",
+   "v": "b49b064",
+   "watched": 7,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 1,
+   "stalls": 1,
+   "longest": 29,
+   "checks": 710,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-03T13:02:12.640Z",
    "code": "BZNGVS",
