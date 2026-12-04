@@ -1,7 +1,37 @@
 {
- "readAt": "2026-12-04T07:00:25.311Z",
+ "readAt": "2026-12-04T08:15:37.251Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "HGWCMZ",
+   "at": "2026-12-04T08:06:34.185Z",
+   "end": "2026-12-04T08:07:54.340Z",
+   "secs": 80,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-04T08:06:34.185Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-04T08:06:36.528Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "24A6NT",
    "at": "2026-12-04T04:27:11.922Z",
@@ -39063,6 +39093,20 @@
  ],
  "jank": [
   {
+   "t": "2026-12-04T08:06:54.209Z",
+   "code": "HGWCMZ",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 16,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-04T04:36:04.280Z",
    "code": "24A6NT",
    "v": "b49b064",
@@ -55080,6 +55124,10 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-04T08:06:37.006Z",
+   "step": "match"
+  },
   {
    "t": "2026-12-04T03:29:16.086Z",
    "step": "landing"
