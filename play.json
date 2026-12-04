@@ -1,18 +1,48 @@
 {
- "readAt": "2026-12-04T21:08:51.365Z",
+ "readAt": "2026-12-04T22:52:17.341Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
-   "code": "9R4TJU",
-   "at": "2026-12-04T20:50:58.415Z",
-   "end": null,
-   "secs": null,
+   "code": "6U95PV",
+   "at": "2026-12-04T22:04:05.400Z",
+   "end": "2026-12-04T22:23:46.048Z",
+   "secs": 1181,
    "door": "open",
    "mode": "quick",
    "humans": 1,
    "together": 1,
    "spectators": 0,
    "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-04T22:04:05.400Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-04T22:04:07.417Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 1154
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "9R4TJU",
+   "at": "2026-12-04T20:50:58.415Z",
+   "end": "2026-12-04T21:26:35.502Z",
+   "secs": 2137,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 2,
    "joins": [
     {
      "t": "2026-12-04T20:50:58.415Z",
@@ -28,9 +58,15 @@
      "trainers": 1,
      "watching": 0,
      "secs": 1043
+    },
+    {
+     "t": "2026-12-04T21:09:03.759Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 1012
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -39235,6 +39271,34 @@
  ],
  "jank": [
   {
+   "t": "2026-12-04T22:23:22.704Z",
+   "code": "6U95PV",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 6,
+   "longest": 1,
+   "checks": 1153,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-04T21:25:55.991Z",
+   "code": "9R4TJU",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 2,
+   "longest": 1,
+   "checks": 1012,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-04T21:08:28.570Z",
    "code": "9R4TJU",
    "v": "b49b064",
@@ -55322,6 +55386,10 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-04T21:55:20.148Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-04T20:40:56.612Z",
    "step": "match"
