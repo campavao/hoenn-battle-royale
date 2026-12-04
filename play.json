@@ -1,5 +1,5 @@
 {
- "readAt": "2026-12-04T20:53:48.606Z",
+ "readAt": "2026-12-04T21:08:51.365Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
@@ -27,7 +27,7 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 1043
     }
    ],
    "live": true,
@@ -39234,6 +39234,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-04T21:08:28.570Z",
+   "code": "9R4TJU",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 2,
+   "longest": 1,
+   "checks": 1043,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-04T20:50:46.069Z",
    "code": "ZSSFBZ",
