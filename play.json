@@ -1,28 +1,40 @@
 {
- "readAt": "2026-12-05T00:52:32.053Z",
+ "readAt": "2026-12-05T01:07:34.731Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "Z9C3R5",
    "at": "2026-12-05T00:52:25.815Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-05T01:02:26.072Z",
+   "secs": 600,
    "door": "open",
    "mode": "quick",
-   "humans": 1,
-   "together": 1,
+   "humans": 2,
+   "together": 2,
    "spectators": 0,
-   "matches": 0,
+   "matches": 1,
    "joins": [
     {
      "t": "2026-12-05T00:52:25.815Z",
+     "how": "quick"
+    },
+    {
+     "t": "2026-12-05T00:52:32.817Z",
      "how": "quick"
     }
    ],
    "versions": [],
    "installs": [],
-   "played": [],
-   "live": true
+   "played": [
+    {
+     "t": "2026-12-05T00:53:25.112Z",
+     "mode": "quick",
+     "trainers": 2,
+     "watching": 0,
+     "secs": 514
+    }
+   ],
+   "exact": true
   },
   {
    "code": "CYH9KJ",
@@ -39395,6 +39407,34 @@
  ],
  "jank": [
   {
+   "t": "2026-12-05T01:01:59.492Z",
+   "code": "Z9C3R5",
+   "v": "b49b064",
+   "watched": 286,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 2,
+   "longest": 3,
+   "checks": 514,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-05T01:01:59.297Z",
+   "code": "Z9C3R5",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 513,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-05T00:10:21.117Z",
    "code": "GGC2AF",
    "v": "b49b064",
@@ -55524,6 +55564,14 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-05T00:53:25.428Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-05T00:53:25.404Z",
+   "step": "match"
+  },
   {
    "t": "2026-12-05T00:50:39.615Z",
    "step": "rom"
