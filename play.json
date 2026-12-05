@@ -1,7 +1,96 @@
 {
- "readAt": "2026-12-05T01:07:34.731Z",
+ "readAt": "2026-12-05T01:37:37.977Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "2DV84M",
+   "at": "2026-12-05T01:32:04.123Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-05T01:32:04.123Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-05T01:33:04.245Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "8ZJ45S",
+   "at": "2026-12-05T01:31:29.349Z",
+   "end": "2026-12-05T01:31:56.231Z",
+   "secs": 27,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-05T01:31:29.349Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "G55Z9Z",
+   "at": "2026-12-05T01:31:20.740Z",
+   "end": "2026-12-05T01:31:25.276Z",
+   "secs": 5,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "N7XP6G",
+   "at": "2026-12-05T01:30:43.035Z",
+   "end": "2026-12-05T01:30:47.641Z",
+   "secs": 5,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-05T01:30:43.035Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "Z9C3R5",
    "at": "2026-12-05T00:52:25.815Z",
@@ -55564,6 +55653,22 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-05T01:33:04.532Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-05T01:30:22.434Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-12-05T01:30:00.261Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-05T01:29:55.945Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-05T00:53:25.428Z",
    "step": "match"
