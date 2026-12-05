@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-05T01:37:37.977Z",
+ "readAt": "2026-12-05T01:52:40.324Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "2DV84M",
    "at": "2026-12-05T01:32:04.123Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-05T01:48:31.547Z",
+   "secs": 987,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -27,10 +27,9 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 890
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -39495,6 +39494,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-05T01:47:54.806Z",
+   "code": "2DV84M",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 890,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-05T01:01:59.492Z",
    "code": "Z9C3R5",
