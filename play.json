@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-05T22:00:57.181Z",
+ "readAt": "2026-12-05T22:15:59.303Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "WVYPDE",
    "at": "2026-12-05T21:53:48.435Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-05T22:12:50.096Z",
+   "secs": 1142,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -27,10 +27,9 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 1117
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -39645,6 +39644,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-05T22:12:26.720Z",
+   "code": "WVYPDE",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 4,
+   "longest": 1,
+   "checks": 1117,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-05T21:53:47.548Z",
    "code": "5NY4CK",
