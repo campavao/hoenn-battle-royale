@@ -1,12 +1,43 @@
 {
- "readAt": "2026-12-05T22:31:01.599Z",
+ "readAt": "2026-12-05T22:46:04.169Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
-   "code": "Y4FS9K",
-   "at": "2026-12-05T22:28:12.424Z",
+   "code": "CNVC54",
+   "at": "2026-12-05T22:35:04.882Z",
    "end": null,
    "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-05T22:35:04.882Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-05T22:35:06.280Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "Y4FS9K",
+   "at": "2026-12-05T22:28:12.424Z",
+   "end": "2026-12-05T22:35:03.764Z",
+   "secs": 411,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,7 +61,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -39696,6 +39726,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-05T22:35:03.763Z",
+   "code": "Y4FS9K",
+   "v": "b49b064",
+   "watched": 122,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 409,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-05T22:12:26.720Z",
    "code": "WVYPDE",
