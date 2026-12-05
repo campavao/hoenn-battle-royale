@@ -1,7 +1,59 @@
 {
- "readAt": "2026-12-05T22:15:59.303Z",
+ "readAt": "2026-12-05T22:31:01.599Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "Y4FS9K",
+   "at": "2026-12-05T22:28:12.424Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-05T22:28:12.424Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-05T22:28:13.952Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "9CF4EV",
+   "at": "2026-12-05T22:27:28.708Z",
+   "end": "2026-12-05T22:27:30.762Z",
+   "secs": 2,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-05T22:27:28.708Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "WVYPDE",
    "at": "2026-12-05T21:53:48.435Z",
