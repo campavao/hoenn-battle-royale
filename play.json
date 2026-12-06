@@ -1,7 +1,37 @@
 {
- "readAt": "2026-12-06T13:08:40.799Z",
+ "readAt": "2026-12-06T18:51:50.755Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "HQHXTB",
+   "at": "2026-12-06T17:29:58.000Z",
+   "end": "2026-12-06T17:38:42.455Z",
+   "secs": 524,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-06T17:29:58.000Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-06T17:30:58.150Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "3K9B7G",
    "at": "2026-12-06T01:55:10.786Z",
@@ -39342,7 +39372,7 @@
   {
    "id": "6144a717",
    "first": "2026-10-17T02:37:29.310Z",
-   "last": "2026-11-27T02:14:39.631Z",
+   "last": "2026-12-06T17:29:44.277Z",
    "since": "2026-10-15",
    "versions": [
     "2",
@@ -39372,7 +39402,7 @@
     "world-50f48803"
    ],
    "solo": 2,
-   "checkins": 109,
+   "checkins": 110,
    "v": "world-50f48803"
   },
   {
@@ -39785,6 +39815,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-06T17:38:42.448Z",
+   "code": "HQHXTB",
+   "v": "b49b064",
+   "watched": 17,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 464,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-06T02:13:17.502Z",
    "code": "3K9B7G",
