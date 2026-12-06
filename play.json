@@ -1,7 +1,38 @@
 {
- "readAt": "2026-12-06T01:31:14.212Z",
+ "readAt": "2026-12-06T02:01:16.955Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "3K9B7G",
+   "at": "2026-12-06T01:55:10.786Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-06T01:55:10.786Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-06T01:55:18.119Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "H58VFZ",
    "at": "2026-12-05T22:46:56.890Z",
