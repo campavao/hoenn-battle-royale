@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-07T01:47:07.251Z",
+ "readAt": "2026-12-07T02:02:10.097Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "B9ZTXS",
    "at": "2026-12-07T01:41:25.893Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-07T01:51:43.345Z",
+   "secs": 617,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,7 +30,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -39846,6 +39845,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-07T01:51:43.239Z",
+   "code": "B9ZTXS",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 2,
+   "longest": 8,
+   "checks": 615,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-06T17:38:42.448Z",
    "code": "HQHXTB",
