@@ -1,7 +1,37 @@
 {
- "readAt": "2026-12-07T04:32:20.852Z",
+ "readAt": "2026-12-07T09:12:05.500Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "B745E5",
+   "at": "2026-12-07T07:32:16.778Z",
+   "end": "2026-12-07T07:51:02.704Z",
+   "secs": 1126,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-07T07:32:16.778Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-07T07:32:19.186Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 1098
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "6YVWCN",
    "at": "2026-12-07T04:09:10.369Z",
@@ -39870,6 +39900,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-07T07:50:37.690Z",
+   "code": "B745E5",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 1098,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-07T04:29:18.263Z",
    "code": "6YVWCN",
