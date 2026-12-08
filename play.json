@@ -1,7 +1,37 @@
 {
- "readAt": "2026-12-08T00:19:41.653Z",
+ "readAt": "2026-12-08T00:34:44.564Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "K3HPJ3",
+   "at": "2026-12-08T00:22:45.431Z",
+   "end": "2026-12-08T00:23:20.259Z",
+   "secs": 35,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-08T00:22:45.431Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-08T00:22:48.082Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "7WSZBE",
    "at": "2026-12-07T20:32:30.151Z",
@@ -40101,6 +40131,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-08T00:23:20.231Z",
+   "code": "K3HPJ3",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 31,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-07T20:51:56.239Z",
    "code": "7WSZBE",
