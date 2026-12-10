@@ -8,7 +8,7 @@
   "scripts": { "start": "exec node --max-old-space-size=192 server.js", "test": "node --test" },
   "engines": { "node": ">=18" },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "license": "MIT"
 }
