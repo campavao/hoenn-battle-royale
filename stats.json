@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T16:22:34.177Z",
+  "at": "2026-12-11T16:37:34.183Z",
   "rooms": 0,
   "roomCap": 40,
   "conns": 0,
@@ -9,11 +9,11 @@
   "matches": 227,
   "statSeen": 40,
   "statSolo": 7,
-  "world": 1,
+  "world": 0,
   "peakWorld": 4,
   "sent": "2.6KB",
   "lines": 46,
   "deployedAt": "2026-11-24T16:26:19.015Z",
   "deploymentId": "596bbedd-f6ce-4309-9ec6-f4242514e412",
-  "readAt": "2026-12-11T16:25:50.398Z"
+  "readAt": "2026-12-11T16:40:53.257Z"
 }
