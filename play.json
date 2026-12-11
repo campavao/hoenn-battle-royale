@@ -1,7 +1,67 @@
 {
- "readAt": "2026-12-11T16:25:50.398Z",
+ "readAt": "2026-12-11T18:10:59.525Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "YQUGRR",
+   "at": "2026-12-11T18:08:56.729Z",
+   "end": "2026-12-11T18:10:45.589Z",
+   "secs": 109,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-11T18:08:56.729Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-11T18:08:58.103Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "NNAER6",
+   "at": "2026-12-11T18:08:24.476Z",
+   "end": "2026-12-11T18:08:41.258Z",
+   "secs": 17,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-11T18:08:24.476Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-11T18:08:27.058Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "G2M29A",
    "at": "2026-12-11T16:15:36.972Z",
@@ -40334,6 +40394,34 @@
  ],
  "jank": [
   {
+   "t": "2026-12-11T18:09:45.475Z",
+   "code": "YQUGRR",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 47,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-11T18:08:41.257Z",
+   "code": "NNAER6",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 14,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-11T16:21:57.799Z",
    "code": "G2M29A",
    "v": "b49b064",
@@ -56813,6 +56901,22 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-11T18:08:27.513Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-11T18:08:17.544Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-12-11T18:07:02.856Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-11T18:07:01.170Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-11T16:09:37.053Z",
    "step": "ask"
