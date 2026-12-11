@@ -1,12 +1,73 @@
 {
- "readAt": "2026-12-11T20:11:13.154Z",
+ "readAt": "2026-12-11T20:26:15.372Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
-   "code": "32VSDK",
-   "at": "2026-12-11T20:06:41.604Z",
+   "code": "JD749V",
+   "at": "2026-12-11T20:23:34.565Z",
    "end": null,
    "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-11T20:23:34.565Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-11T20:23:35.668Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "F8RFU9",
+   "at": "2026-12-11T20:19:37.476Z",
+   "end": "2026-12-11T20:23:33.269Z",
+   "secs": 236,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-11T20:19:37.476Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-11T20:19:38.976Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "32VSDK",
+   "at": "2026-12-11T20:06:41.604Z",
+   "end": "2026-12-11T20:19:27.635Z",
+   "secs": 766,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -27,10 +88,9 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 726
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -40424,6 +40484,34 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-11T20:23:33.268Z",
+   "code": "F8RFU9",
+   "v": "b49b064",
+   "watched": 8,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 234,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-11T20:18:51.680Z",
+   "code": "32VSDK",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 725,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-11T18:09:45.475Z",
    "code": "YQUGRR",
