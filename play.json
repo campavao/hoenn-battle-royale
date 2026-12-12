@@ -1,7 +1,134 @@
 {
- "readAt": "2026-12-11T20:56:19.857Z",
+ "readAt": "2026-12-12T07:57:21.026Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "2EPQ5J",
+   "at": "2026-12-12T03:56:09.657Z",
+   "end": "2026-12-12T03:57:37.564Z",
+   "secs": 88,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-12T03:56:09.657Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-12T03:56:12.280Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "DX8AQ8",
+   "at": "2026-12-12T00:55:06.761Z",
+   "end": "2026-12-12T01:25:00.895Z",
+   "secs": 1794,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 2,
+   "joins": [
+    {
+     "t": "2026-12-12T00:55:06.761Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-12T00:55:07.720Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 729
+    },
+    {
+     "t": "2026-12-12T01:07:49.596Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 1005
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "3UDY8X",
+   "at": "2026-12-12T00:47:32.768Z",
+   "end": "2026-12-12T00:52:47.360Z",
+   "secs": 315,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-12T00:47:32.768Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-12T00:47:33.835Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "U92Q8C",
+   "at": "2026-12-12T00:34:39.826Z",
+   "end": "2026-12-12T00:37:54.455Z",
+   "secs": 195,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-12T00:34:39.826Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-12T00:34:41.055Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "T9DVPZ",
    "at": "2026-12-11T20:38:56.475Z",
@@ -40248,13 +40375,13 @@
   {
    "id": "468cd4fb",
    "first": "2026-12-02T02:38:28.053Z",
-   "last": "2026-12-03T05:04:40.389Z",
+   "last": "2026-12-12T00:47:31.667Z",
    "since": "2026-12-02",
    "versions": [
     "world-50f48803"
    ],
    "solo": 3,
-   "checkins": 10,
+   "checkins": 12,
    "v": "world-50f48803"
   },
   {
@@ -40513,6 +40640,48 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-12T03:56:37.523Z",
+   "code": "2EPQ5J",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 25,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-12T01:24:35.086Z",
+   "code": "DX8AQ8",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 1005,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-12T01:07:16.932Z",
+   "code": "DX8AQ8",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 2,
+   "longest": 1,
+   "checks": 729,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-11T20:53:35.678Z",
    "code": "T9DVPZ",
@@ -57077,6 +57246,34 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-12T03:56:12.693Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-12T03:55:38.504Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-12-12T03:55:18.038Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-12T03:53:17.113Z",
+   "step": "landing"
+  },
+  {
+   "t": "2026-12-11T23:38:47.254Z",
+   "step": "bad-size"
+  },
+  {
+   "t": "2026-12-11T23:37:58.906Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-11T23:37:55.838Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-11T20:06:45.835Z",
    "step": "match"
