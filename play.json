@@ -1,7 +1,37 @@
 {
- "readAt": "2026-12-13T02:53:36.357Z",
+ "readAt": "2026-12-13T03:08:38.626Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "4GP4DS",
+   "at": "2026-12-13T03:02:53.372Z",
+   "end": "2026-12-13T03:03:55.493Z",
+   "secs": 62,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-13T03:02:53.372Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-13T03:02:58.615Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "UUXA8Y",
    "at": "2026-12-13T02:43:36.123Z",
@@ -40837,9 +40867,27 @@
    "solo": 1,
    "checkins": 1,
    "v": "world-50f48803"
+  },
+  {
+   "id": "aed0b746",
+   "first": "2026-12-13T02:59:16.554Z",
+   "last": "2026-12-13T02:59:16.554Z",
+   "since": "2026-12-13",
+   "versions": [
+    "world-50f48803"
+   ],
+   "solo": 2,
+   "checkins": 1,
+   "v": "world-50f48803"
   }
  ],
  "solo": [
+  {
+   "t": "2026-12-13T02:59:16.554Z",
+   "install": "aed0b746",
+   "n": 2,
+   "v": "world-50f48803"
+  },
   {
    "t": "2026-12-02T03:12:27.839Z",
    "install": "371005fc",
