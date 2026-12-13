@@ -1,7 +1,49 @@
 {
- "readAt": "2026-12-13T02:38:34.204Z",
+ "readAt": "2026-12-13T02:53:36.357Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "UUXA8Y",
+   "at": "2026-12-13T02:43:36.123Z",
+   "end": "2026-12-13T02:43:41.916Z",
+   "secs": 6,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-13T02:43:36.123Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "4UNZ95",
+   "at": "2026-12-13T02:42:58.692Z",
+   "end": "2026-12-13T02:43:06.721Z",
+   "secs": 8,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-13T02:42:58.692Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "62CKQ7",
    "at": "2026-12-13T02:29:38.182Z",
