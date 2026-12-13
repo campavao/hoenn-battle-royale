@@ -1,7 +1,7 @@
 {
- "readAt": "2026-12-05T01:07:34.731Z",
+ "readAt": "2026-12-13T02:08:30.923Z",
  "from": "2026-11-22T00:06:55.860Z",
- "matches": 33,
+ "matches": 34,
  "players": [
   {
    "id": "a542e45f6cec",
@@ -32,6 +32,16 @@
    "wins": 1,
    "best": 1,
    "last": "2026-11-22T00:37:47.161Z"
+  },
+  {
+   "id": "d6d23d9be9a5",
+   "name": "TEDDIKO",
+   "skin": 0,
+   "rating": 1016,
+   "played": 1,
+   "wins": 1,
+   "best": 1,
+   "last": "2026-12-13T01:55:06.400Z"
   },
   {
    "id": "82ab7c8245a7",
@@ -152,6 +162,16 @@
    "wins": 0,
    "best": 2,
    "last": "2026-11-22T00:37:47.161Z"
+  },
+  {
+   "id": "7a9f7c63c5ac",
+   "name": "TREY",
+   "skin": 0,
+   "rating": 984,
+   "played": 1,
+   "wins": 0,
+   "best": 5,
+   "last": "2026-12-13T01:55:06.400Z"
   },
   {
    "id": "60bba1c33efa",
