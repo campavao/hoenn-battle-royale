@@ -1,7 +1,24 @@
 {
- "readAt": "2026-12-12T23:53:13.901Z",
+ "readAt": "2026-12-13T00:38:17.603Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "3JBQMJ",
+   "at": "2026-12-13T00:38:00.772Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": [],
+   "live": true
+  },
   {
    "code": "YRAMXH",
    "at": "2026-12-12T23:45:44.997Z",
