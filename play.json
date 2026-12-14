@@ -1,5 +1,5 @@
 {
- "readAt": "2026-12-14T02:18:57.800Z",
+ "readAt": "2026-12-14T03:19:02.230Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
@@ -30,8 +30,8 @@
   {
    "code": "2BHGJF",
    "at": "2026-12-13T23:08:23.033Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-14T03:09:29.168Z",
+   "secs": 14466,
    "door": "open",
    "mode": "host",
    "humans": 3,
@@ -63,7 +63,6 @@
      "secs": 1068
     }
    ],
-   "live": true,
    "exact": true
   },
   {
