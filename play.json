@@ -1,12 +1,42 @@
 {
- "readAt": "2026-12-14T19:46:50.656Z",
+ "readAt": "2026-12-14T20:01:54.396Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
+   "code": "R9R533",
+   "at": "2026-12-14T19:52:19.426Z",
+   "end": "2026-12-14T19:59:40.332Z",
+   "secs": 441,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-14T19:52:19.426Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-14T19:52:20.907Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
    "code": "68YVVC",
    "at": "2026-12-14T19:44:57.125Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-14T19:52:19.383Z",
+   "secs": 442,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,14 +60,13 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
    "code": "NW54KJ",
    "at": "2026-12-14T19:41:29.622Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-14T19:51:42.254Z",
+   "secs": 613,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -61,7 +90,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -41413,6 +41441,34 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-14T19:51:42.202Z",
+   "code": "NW54KJ",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 1,
+   "stalls": 1,
+   "longest": 13,
+   "checks": 596,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-14T19:51:19.331Z",
+   "code": "68YVVC",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 2,
+   "longest": 1,
+   "checks": 321,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-14T02:14:14.875Z",
    "code": "PWFZQ7",
