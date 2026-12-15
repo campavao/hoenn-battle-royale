@@ -1,7 +1,49 @@
 {
- "readAt": "2026-12-15T13:22:50.500Z",
+ "readAt": "2026-12-15T14:52:59.614Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "ARPGEY",
+   "at": "2026-12-15T14:49:52.257Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-15T14:49:56.436Z",
+     "mode": "host",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "6P48TE",
+   "at": "2026-12-15T14:48:32.747Z",
+   "end": "2026-12-15T14:48:53.482Z",
+   "secs": 21,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "TCFTX6",
    "at": "2026-12-15T02:35:57.729Z",
