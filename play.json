@@ -1,12 +1,37 @@
 {
- "readAt": "2026-12-15T14:52:59.614Z",
+ "readAt": "2026-12-15T15:08:02.213Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
+   "code": "K5M5WQ",
+   "at": "2026-12-15T14:53:29.218Z",
+   "end": "2026-12-15T15:07:22.372Z",
+   "secs": 833,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-15T14:53:30.899Z",
+     "mode": "host",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 800
+    }
+   ],
+   "exact": true
+  },
+  {
    "code": "ARPGEY",
    "at": "2026-12-15T14:49:52.257Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-15T14:53:27.306Z",
+   "secs": 215,
    "door": "open",
    "mode": "host",
    "humans": 1,
@@ -25,7 +50,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -41762,6 +41786,34 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-15T15:06:50.818Z",
+   "code": "K5M5WQ",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 799,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-15T14:53:27.305Z",
+   "code": "ARPGEY",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 210,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-15T02:57:49.968Z",
    "code": "TCFTX6",
