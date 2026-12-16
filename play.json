@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-16T22:06:13.186Z",
+ "readAt": "2026-12-16T22:21:16.117Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "Y75GW4",
    "at": "2026-12-16T21:20:19.192Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-16T22:19:00.130Z",
+   "secs": 3521,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -41,10 +41,9 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 1195
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -42309,6 +42308,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-16T22:18:20.547Z",
+   "code": "Y75GW4",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 1,
+   "stalls": 4,
+   "longest": 28,
+   "checks": 1167,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-16T21:57:53.861Z",
    "code": "Y75GW4",
