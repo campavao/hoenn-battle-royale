@@ -1,7 +1,305 @@
 {
- "readAt": "2026-12-15T15:08:02.213Z",
+ "readAt": "2026-12-16T06:41:46.345Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "4H43SA",
+   "at": "2026-12-16T01:15:16.190Z",
+   "end": "2026-12-16T01:28:48.714Z",
+   "secs": 813,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-16T01:15:16.190Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-16T01:15:17.992Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "AFMSFE",
+   "at": "2026-12-16T01:12:53.125Z",
+   "end": "2026-12-16T01:15:14.870Z",
+   "secs": 142,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-16T01:12:53.125Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-16T01:12:54.266Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "3E7HXV",
+   "at": "2026-12-16T00:58:36.046Z",
+   "end": "2026-12-16T01:12:51.887Z",
+   "secs": 856,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-16T00:58:36.046Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-16T00:58:37.531Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "3H5F3K",
+   "at": "2026-12-16T00:53:45.203Z",
+   "end": "2026-12-16T00:57:59.525Z",
+   "secs": 254,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-16T00:53:45.203Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-16T00:53:46.227Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "MKECXV",
+   "at": "2026-12-16T00:48:58.709Z",
+   "end": "2026-12-16T00:52:48.437Z",
+   "secs": 230,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-16T00:48:58.709Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-16T00:49:00.243Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "X3BC73",
+   "at": "2026-12-16T00:43:34.318Z",
+   "end": "2026-12-16T00:44:13.656Z",
+   "secs": 39,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-16T00:43:34.318Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-16T00:43:41.889Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "J4WR95",
+   "at": "2026-12-15T21:56:37.074Z",
+   "end": "2026-12-15T22:35:41.752Z",
+   "secs": 2345,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 2,
+   "joins": [
+    {
+     "t": "2026-12-15T21:56:37.074Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-15T21:56:46.545Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 1202
+    },
+    {
+     "t": "2026-12-15T22:17:13.130Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 1086
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "UA7YXS",
+   "at": "2026-12-15T21:19:49.213Z",
+   "end": "2026-12-15T21:27:27.171Z",
+   "secs": 458,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-15T21:19:49.213Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-15T21:19:50.354Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "RP3ZTC",
+   "at": "2026-12-15T19:34:22.817Z",
+   "end": "2026-12-15T19:46:33.086Z",
+   "secs": 730,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-15T19:34:22.817Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-15T19:34:24.263Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "ZQWVZZ",
+   "at": "2026-12-15T19:34:01.702Z",
+   "end": "2026-12-15T19:34:07.951Z",
+   "secs": 6,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-15T19:34:01.702Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "K5M5WQ",
    "at": "2026-12-15T14:53:29.218Z",
@@ -41787,6 +42085,118 @@
  ],
  "jank": [
   {
+   "t": "2026-12-16T01:27:48.672Z",
+   "code": "4H43SA",
+   "v": "b49b064",
+   "watched": 1,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 750,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-16T01:15:14.869Z",
+   "code": "AFMSFE",
+   "v": "b49b064",
+   "watched": 4,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 140,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-16T01:12:51.887Z",
+   "code": "3E7HXV",
+   "v": "b49b064",
+   "watched": 2,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 854,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-16T00:57:59.525Z",
+   "code": "3H5F3K",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 253,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-16T00:52:48.437Z",
+   "code": "MKECXV",
+   "v": "b49b064",
+   "watched": 11,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 228,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-16T00:44:13.656Z",
+   "code": "X3BC73",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 31,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-15T22:35:18.785Z",
+   "code": "J4WR95",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 1,
+   "stalls": 1,
+   "longest": 10,
+   "checks": 1075,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-15T22:16:48.788Z",
+   "code": "J4WR95",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 2,
+   "stalls": 5,
+   "longest": 306,
+   "checks": 827,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-15T15:06:50.818Z",
    "code": "K5M5WQ",
    "v": "b49b064",
@@ -58784,6 +59194,26 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-15T22:59:59.994Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-15T22:59:55.373Z",
+   "step": "landing"
+  },
+  {
+   "t": "2026-12-15T19:34:25.979Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-15T19:33:33.900Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-12-15T19:33:33.895Z",
+   "step": "ask"
+  },
   {
    "t": "2026-12-15T00:04:13.074Z",
    "step": "match"
