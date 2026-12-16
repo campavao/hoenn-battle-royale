@@ -1,7 +1,38 @@
 {
- "readAt": "2026-12-16T17:35:28.020Z",
+ "readAt": "2026-12-16T18:35:39.499Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "XEE2VC",
+   "at": "2026-12-16T18:20:28.276Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-16T18:20:28.276Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-16T18:21:07.803Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "4H43SA",
    "at": "2026-12-16T01:15:16.190Z",
