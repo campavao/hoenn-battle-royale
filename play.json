@@ -1,5 +1,5 @@
 {
- "readAt": "2026-12-16T21:21:04.642Z",
+ "readAt": "2026-12-16T21:51:10.473Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
@@ -12,7 +12,7 @@
    "humans": 1,
    "together": 1,
    "spectators": 0,
-   "matches": 1,
+   "matches": 2,
    "joins": [
     {
      "t": "2026-12-16T21:20:19.192Z",
@@ -24,6 +24,13 @@
    "played": [
     {
      "t": "2026-12-16T21:20:20.290Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 1117
+    },
+    {
+     "t": "2026-12-16T21:39:23.601Z",
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
@@ -42295,6 +42302,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-16T21:38:57.015Z",
+   "code": "Y75GW4",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 1,
+   "cam": 0,
+   "lost": 1,
+   "stalls": 2,
+   "longest": 239,
+   "checks": 877,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-16T21:20:18.227Z",
    "code": "SS882B",
