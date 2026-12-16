@@ -1,12 +1,73 @@
 {
- "readAt": "2026-12-16T20:05:50.930Z",
+ "readAt": "2026-12-16T20:20:55.322Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
-   "code": "UVTQVH",
-   "at": "2026-12-16T20:03:43.587Z",
+   "code": "RHECAF",
+   "at": "2026-12-16T20:14:28.555Z",
    "end": null,
    "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-16T20:14:28.555Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-16T20:14:29.473Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "2DBEC8",
+   "at": "2026-12-16T20:10:01.023Z",
+   "end": "2026-12-16T20:14:27.501Z",
+   "secs": 266,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-16T20:10:01.023Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-16T20:10:01.991Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "UVTQVH",
+   "at": "2026-12-16T20:03:43.587Z",
+   "end": "2026-12-16T20:09:59.719Z",
+   "secs": 376,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,7 +91,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -42145,6 +42205,34 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-16T20:14:27.500Z",
+   "code": "2DBEC8",
+   "v": "b49b064",
+   "watched": 2,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 265,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-16T20:09:59.718Z",
+   "code": "UVTQVH",
+   "v": "b49b064",
+   "watched": 7,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 373,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-16T18:36:01.166Z",
    "code": "XEE2VC",
