@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-16T18:35:39.499Z",
+ "readAt": "2026-12-16T18:50:42.604Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "XEE2VC",
    "at": "2026-12-16T18:20:28.276Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-16T18:36:01.166Z",
+   "secs": 933,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,7 +30,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -42115,6 +42114,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-16T18:36:01.166Z",
+   "code": "XEE2VC",
+   "v": "b49b064",
+   "watched": 5,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 2,
+   "longest": 1,
+   "checks": 893,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-16T01:27:48.672Z",
    "code": "4H43SA",
