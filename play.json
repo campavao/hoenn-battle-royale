@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-17T18:55:38.043Z",
+ "readAt": "2026-12-17T19:10:40.934Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "C8Z9NG",
    "at": "2026-12-17T18:45:02.794Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-17T19:03:29.215Z",
+   "secs": 1106,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -27,10 +27,9 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 1082
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -42399,6 +42398,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-17T19:03:06.166Z",
+   "code": "C8Z9NG",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 1082,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-17T14:35:25.131Z",
    "code": "4G8PUW",
