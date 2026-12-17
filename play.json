@@ -1,7 +1,38 @@
 {
- "readAt": "2026-12-17T03:18:57.040Z",
+ "readAt": "2026-12-17T08:34:25.011Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "W5SQ29",
+   "at": "2026-12-17T08:28:04.094Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-17T08:28:04.094Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-17T08:28:07.751Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "Y75GW4",
    "at": "2026-12-16T21:20:19.192Z",
@@ -59516,6 +59547,22 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-17T08:28:08.030Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-17T08:27:55.336Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-12-17T08:27:22.213Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-17T08:27:15.471Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-17T03:17:58.475Z",
    "step": "landing"
