@@ -1,7 +1,38 @@
 {
- "readAt": "2026-12-18T07:42:18.609Z",
+ "readAt": "2026-12-18T23:29:33.866Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "9Q6XS3",
+   "at": "2026-12-18T23:28:02.109Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-18T23:28:02.109Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-18T23:28:05.915Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "C8Z9NG",
    "at": "2026-12-17T18:45:02.794Z",
@@ -59648,6 +59679,10 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-18T23:28:06.888Z",
+   "step": "match"
+  },
   {
    "t": "2026-12-18T07:40:10.514Z",
    "step": "ask"
