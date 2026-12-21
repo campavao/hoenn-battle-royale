@@ -1,10 +1,10 @@
 {
- "readAt": "2026-12-21T12:06:34.347Z",
+ "readAt": "2026-12-21T12:21:37.108Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
-   "code": "ZPQ2WZ",
-   "at": "2026-12-21T12:02:57.095Z",
+   "code": "PPQHFN",
+   "at": "2026-12-21T12:15:03.891Z",
    "end": null,
    "secs": null,
    "door": "open",
@@ -15,7 +15,7 @@
    "matches": 1,
    "joins": [
     {
-     "t": "2026-12-21T12:03:07.960Z",
+     "t": "2026-12-21T12:15:14.446Z",
      "how": "code"
     }
    ],
@@ -23,7 +23,7 @@
    "installs": [],
    "played": [
     {
-     "t": "2026-12-21T12:03:11.503Z",
+     "t": "2026-12-21T12:15:15.748Z",
      "mode": "host",
      "trainers": 2,
      "watching": 0,
@@ -31,6 +31,44 @@
     }
    ],
    "live": true,
+   "exact": true
+  },
+  {
+   "code": "ZPQ2WZ",
+   "at": "2026-12-21T12:02:57.095Z",
+   "end": "2026-12-21T12:15:02.066Z",
+   "secs": 725,
+   "door": "open",
+   "mode": "host",
+   "humans": 2,
+   "together": 2,
+   "spectators": 1,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-21T12:03:07.960Z",
+     "how": "code"
+    },
+    {
+     "t": "2026-12-21T12:14:27.893Z",
+     "how": "spectate"
+    }
+   ],
+   "versions": [
+    "world-50f48803"
+   ],
+   "installs": [
+    "d644c79a"
+   ],
+   "played": [
+    {
+     "t": "2026-12-21T12:03:11.503Z",
+     "mode": "host",
+     "trainers": 2,
+     "watching": 0,
+     "secs": 696
+    }
+   ],
    "exact": true
   },
   {
@@ -42258,14 +42296,14 @@
   {
    "id": "d644c79a",
    "first": "2026-11-21T12:26:53.188Z",
-   "last": "2026-12-21T12:01:52.640Z",
+   "last": "2026-12-21T12:14:28.688Z",
    "since": "2026-11-16",
    "versions": [
     "world-8bf416d6",
     "world-50f48803"
    ],
    "solo": 2,
-   "checkins": 10,
+   "checkins": 11,
    "v": "world-50f48803"
   },
   {
@@ -42579,6 +42617,34 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-21T12:14:47.374Z",
+   "code": "ZPQ2WZ",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 695,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-21T12:14:47.372Z",
+   "code": "ZPQ2WZ",
+   "v": "b49b064",
+   "watched": 11,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 3,
+   "longest": 3,
+   "checks": 19,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-21T12:02:37.009Z",
    "code": "CUP2TM",
