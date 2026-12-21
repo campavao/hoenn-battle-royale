@@ -1,7 +1,58 @@
 {
- "readAt": "2026-12-21T12:36:40.174Z",
+ "readAt": "2026-12-21T17:23:11.309Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "NXRG4Z",
+   "at": "2026-12-21T16:35:10.573Z",
+   "end": "2026-12-21T16:45:52.788Z",
+   "secs": 642,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-21T16:35:10.573Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-21T16:35:12.323Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "5224CD",
+   "at": "2026-12-21T16:34:43.516Z",
+   "end": "2026-12-21T16:34:48.299Z",
+   "secs": 5,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-21T16:34:43.516Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "PPQHFN",
    "at": "2026-12-21T12:15:03.891Z",
@@ -42621,6 +42672,20 @@
  ],
  "jank": [
   {
+   "t": "2026-12-21T16:44:52.721Z",
+   "code": "NXRG4Z",
+   "v": "b49b064",
+   "watched": 65,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 580,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-21T12:29:36.595Z",
    "code": "PPQHFN",
    "v": "b49b064",
@@ -59996,6 +60061,18 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-21T16:35:12.744Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-21T16:33:18.984Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-12-21T16:32:37.944Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-21T12:01:58.048Z",
    "step": "match"
