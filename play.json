@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-21T12:21:37.108Z",
+ "readAt": "2026-12-21T12:36:40.174Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "PPQHFN",
    "at": "2026-12-21T12:15:03.891Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-21T12:30:41.661Z",
+   "secs": 938,
    "door": "open",
    "mode": "host",
    "humans": 2,
@@ -16,6 +16,10 @@
    "joins": [
     {
      "t": "2026-12-21T12:15:14.446Z",
+     "how": "code"
+    },
+    {
+     "t": "2026-12-21T12:30:06.340Z",
      "how": "code"
     }
    ],
@@ -27,10 +31,9 @@
      "mode": "host",
      "trainers": 2,
      "watching": 0,
-     "secs": null
+     "secs": 861
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -42617,6 +42620,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-21T12:29:36.595Z",
+   "code": "PPQHFN",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 860,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-21T12:14:47.374Z",
    "code": "ZPQ2WZ",
