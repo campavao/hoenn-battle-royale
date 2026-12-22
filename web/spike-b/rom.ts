@@ -58,6 +58,10 @@ const BR_PHASE_SAFARI = 1;
 const BR_PHASE_PLAY = 2;
 /** An event's first piece (web/src/match/events.ts's eventKey(0, 0)). */
 const LEGEND_KEY = 0xb000;
+/** br_loot.h: BR_LOOT_KEY_RELEASED is BR_LOOT_KEY_FREED (0x4000) | seat << 8 | n; the events'
+ *  keys (BR_EVENT_KEY_BASE 0xB000 on) and nobody's (0x8000 on) never carry that bit alone. */
+const RELEASED_KEY_BIT = 0x4000;
+const isReleasedKey = (key: number) => (key & 0xc000) === RELEASED_KEY_BIT;
 /** Event 0's trader (BR_EVENT_TRADER_KEY), and below it his claim key. */
 const TRADER_KEY = 0xb00f;
 /** struct BrNetlink's myId and recvFlags (br_netlink.h). */
@@ -994,7 +998,10 @@ export async function bootRom({ emu, rom, sym }: RomFiles, seed: number, skinOf:
       if (t.length) foeTeam = t.map((m) => ({ sp: m.species, lv: m.level }));
     });
     const pub = emu.onFrame(() => drain((m) => {
-      if (m.t === 'spill' && m.seat === ME && !m.bag) for (const r of m.mons) released.push({ species: r.species, level: r.level, ...goneHp });
+      // Only BrLoot_Released's rows (BR_LOOT_KEY_FREED keys): br_legend.c's PutBack sends the
+      // legendary back under my seat in the same shape, with the event's own key, and reading
+      // that as a release laid a second one beside me after every run from it (#441).
+      if (m.t === 'spill' && m.seat === ME && !m.bag) for (const r of m.mons) { if (isReleasedKey(r.key)) released.push({ species: r.species, level: r.level, ...goneHp }); }
       else if (m.t === 'party' && m.seat === FOE_SEAT) foe = m.mons.map((r) => ({ hp: r.hp, maxHp: r.maxHp }));
       else if (m.t === 'spent' && m.seat === FOE_SEAT) spent = m.items;
       else published(m);
