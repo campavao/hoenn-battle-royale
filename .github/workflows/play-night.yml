@@ -1,0 +1,48 @@
+name: play night
+
+# The weekly play window's post in the community's Discord (the play data, 12-21: sessions
+# peak 7 to 10 pm ET, Monday is the busiest weekday, and a room with two people in it is rare).
+# tools/br/play-night.mjs owns the window and the words; it prints the post only when the pass
+# falls in the window's post hour, so the two crons (New York's two offsets) make one post a
+# week. The webhook URL is a secret (anyone with one can post); without it, nothing is posted.
+# Run it by hand with "force" to post now.
+on:
+  schedule:
+    - cron: '30 22 * * 1' # Monday 18:30 EDT
+    - cron: '30 23 * * 1' # Monday 18:30 EST
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Post now, whatever the clock says
+        type: boolean
+        default: false
+
+concurrency:
+  group: play-night
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: tools/br
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Post the play window to Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_PLAYNIGHT_WEBHOOK }}
+          FORCE: ${{ inputs.force == true && '--force' || '' }}
+        run: |
+          if [ -z "$WEBHOOK" ]; then echo "no DISCORD_PLAYNIGHT_WEBHOOK; not posted"; exit 0; fi
+          text="$(node tools/br/play-night.mjs $FORCE)"
+          if [ -z "$text" ]; then echo "not the window's post hour; nothing posted"; exit 0; fi
+          jq -n --arg c "$text" '{content: $c, allowed_mentions: {parse: []}}' \
+            | curl -fsS --max-time 20 -H 'Content-Type: application/json' -d @- "$WEBHOOK"
+          echo "posted"
