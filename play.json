@@ -1,12 +1,43 @@
 {
- "readAt": "2026-12-22T03:58:33.433Z",
+ "readAt": "2026-12-22T04:13:35.347Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
-   "code": "JV9382",
-   "at": "2026-12-22T03:57:39.869Z",
+   "code": "8CKS58",
+   "at": "2026-12-22T04:06:12.033Z",
    "end": null,
    "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-22T04:06:12.033Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-22T04:06:13.310Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "JV9382",
+   "at": "2026-12-22T03:57:39.869Z",
+   "end": "2026-12-22T04:06:07.066Z",
+   "secs": 507,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,7 +61,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -42762,6 +42792,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-22T04:06:07.061Z",
+   "code": "JV9382",
+   "v": "b49b064",
+   "watched": 5,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 471,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-21T22:21:23.641Z",
    "code": "UGBR3V",
