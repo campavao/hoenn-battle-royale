@@ -49,6 +49,7 @@ export const FILE_SECONDS = {
   'spikeb-pwa-edges.spec.ts': 25,
   'spikeb-loading.spec.ts': 60,
   'spikeb-legend-start.spec.ts': 460,
+  'spikeb-legend-run.spec.ts': 150,
   'spikeb-fame-mine.spec.ts': 260,
   'spikeb-delays.spec.ts': 330,
   'spikeb-summary.spec.ts': 220,
