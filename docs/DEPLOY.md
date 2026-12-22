@@ -256,6 +256,10 @@ AutoMod, the welcome post, a permanent invite). It runs again safely, and needs 
   (the URL on stdin, not the command line), so it takes effect at the next release, not mid-match. `.railway/railway.ts` `preserve()`s it.
 - `releases` is the repo secret `DISCORD_RELEASES_WEBHOOK`, which the release job's last step posts
   to. A release without it posts nothing and still passes.
+- `playNight` (made by `tools/br/discord-webhook.mjs hoenn-find-a-match "Play night" playNight`,
+  2026-12-21) is the repo secret `DISCORD_PLAYNIGHT_WEBHOOK`. `.github/workflows/play-night.yml`
+  posts the weekly play window with it, Monday 7 to 10 pm ET; the window is `WINDOW` in
+  `tools/br/play-night.mjs` and nowhere else. Without the secret, nothing is posted.
 
 ## By tag (CI does all of the above)
 
