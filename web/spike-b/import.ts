@@ -35,9 +35,12 @@ export async function importRom(emu: Emulator): Promise<void> {
   // One step first: what a tile says before there is a ROM to play it on.
   const ask: DrawnScreen = noticeScreen(() => ({
     title: 'ONE STEP FIRST',
+    // What a good file is, in the terms a file picker shows (the newcomer funnel, 12-21: most
+    // rejections were the wrong size, a save or a trimmed copy picked for the game).
     lines: [
-      { text: 'HOENN BATTLE ROYALE plays on your own POKEMON EMERALD (U) ROM, a 16 MiB .gba file.' },
-      { text: 'Pick it once. A .zip works too. It stays in this browser on this device and is never uploaded.' },
+      { text: 'HOENN BATTLE ROYALE plays on your own POKEMON EMERALD (U) ROM. Pick it once: it stays in this browser on this device and is never uploaded.' },
+      { text: 'A good file is the US Pokemon Emerald game, exactly 16 MB (16,777,216 bytes), ending in .gba, or a .zip with that file inside.', id: 'import-good' },
+      { text: 'Not a .sav save file, not a trimmed or patched copy, and not Ruby, Sapphire, FireRed or LeafGreen.' },
       { text: error, id: 'import-error', color: TEXT_RED },
     ],
     buttons: [
@@ -86,7 +89,7 @@ export async function importRom(emu: Emulator): Promise<void> {
       // A local build: dev runs it without a patch (loadRom).
       if (import.meta.env.DEV && isPrePatched(got)) { resolve(got); return; }
       const result = await checkEmerald(got);
-      if (!result.ok) { seen(`bad-${romProblem(got, result) ?? 'changed'}`); fail(explainRom(got, result)); return; }
+      if (!result.ok) { seen(`bad-${romProblem(got, result) ?? 'changed'}`); fail(explainRom(got, result, unpacked.from ?? file.name)); return; }
       seen('rom');
       resolve(got);
     };

@@ -43,6 +43,8 @@ test('a newcomer sees the menu, sharp, a tile asks for the ROM, and the ROM brin
 
     await page.locator('#landing-quick-play').click();
     await expect(page.locator('#pick-rom-ask')).toBeVisible();
+    // The ask says what a good file is, in a file picker's terms (the funnel's wrong sizes).
+    await expect(page.locator('#import-good')).toContainText('16 MB (16,777,216 bytes)');
     await page.screenshot({ path: test.info().outputPath('landing-ask.png') });
     await page.locator('#pick-rom-back').click();
     await expect(page.locator('#landing-quick-play')).toBeVisible();
@@ -50,6 +52,10 @@ test('a newcomer sees the menu, sharp, a tile asks for the ROM, and the ROM brin
     // A file that is not one says why, in words, on the ask.
     await page.locator('#rom-input').setInputFiles({ name: 'notes.txt', mimeType: 'text/plain', buffer: Buffer.from('not a rom') });
     await expect(page.locator('#import-error')).toContainText("isn't a ROM");
+    // A save picked for the game is named as one, with its size.
+    await page.locator('#rom-input').setInputFiles({ name: 'Pokemon Emerald.sav', mimeType: 'application/octet-stream', buffer: Buffer.alloc(128 * 1024) });
+    await expect(page.locator('#import-error')).toContainText('save file (128 KB)');
+    await page.screenshot({ path: test.info().outputPath('landing-ask-save.png') });
 
     test.skip(!romExists(), `no ROM at ${romPath()}: the rest is the ROM's`);
     // Zipped, the way most copies are (src/rom/romfile.ts).
