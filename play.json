@@ -1,7 +1,38 @@
 {
- "readAt": "2026-12-22T03:28:29.734Z",
+ "readAt": "2026-12-22T03:58:33.433Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "JV9382",
+   "at": "2026-12-22T03:57:39.869Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-22T03:57:39.869Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-22T03:58:15.315Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "UGBR3V",
    "at": "2026-12-21T22:14:30.877Z",
@@ -60149,6 +60180,14 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-22T03:58:15.528Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-22T03:57:35.482Z",
+   "step": "rom"
+  },
   {
    "t": "2026-12-22T03:21:11.819Z",
    "step": "landing"
