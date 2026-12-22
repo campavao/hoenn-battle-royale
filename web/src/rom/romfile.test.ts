@@ -86,7 +86,7 @@ describe('the file a player picks (Cam, 11-21: conversion)', () => {
 
   it('says what to do with a zip with no ROM in it, a .7z and a .rar', async () => {
     const none = await unpackRom(await zip([{ name: 'a.txt', data: new Uint8Array(10) }, { name: 'b.txt', data: new Uint8Array(10) }]));
-    expect(!none.ok && none.reason).toMatch(/no 16 MiB \.gba/);
+    expect(!none.ok && none.reason).toMatch(/no 16 MB \.gba/);
     const sevenZ = await unpackRom(new Uint8Array([0x37, 0x7a, 0xbc, 0xaf, 0x27, 0x1c, 0, 0]));
     expect(!sevenZ.ok && sevenZ.reason).toMatch(/\.7z/);
     const rar = await unpackRom(new Uint8Array([0x52, 0x61, 0x72, 0x21, 0x1a, 0x07]));
@@ -95,10 +95,21 @@ describe('the file a player picks (Cam, 11-21: conversion)', () => {
 
   it('explains a no in words a player can act on', () => {
     const no = { ok: false, sha1: '' };
-    expect(explainRom(new Uint8Array(8 * 1024 * 1024), no)).toMatch(/8\.0 MiB.*exactly 16 MiB/);
+    expect(explainRom(new Uint8Array(8 * 1024 * 1024), no)).toMatch(/8\.0 MB, a trimmed or partial copy.*exactly 16 MB \(16,777,216 bytes\)/);
+    expect(explainRom(new Uint8Array(17 * 1024 * 1024), no)).toMatch(/17\.0 MB; the Emerald ROM is exactly 16 MB/);
     expect(explainRom(rom('BPRE'), no)).toBe("That's Pokemon FireRed. This plays on Pokemon Emerald (US).");
     expect(explainRom(rom('BPED'), no)).toMatch(/German Emerald.*US\/English/);
     expect(explainRom(rom('ABCD'), no)).toMatch(/isn't Pokemon Emerald/);
     expect(explainRom(rom(), no)).toMatch(/changed copy/);
+  });
+
+  // The funnel's "wrong size" is most often not a ROM at all: the file picked for the game.
+  it('names a save, a save state, a padded dump and an empty file by what they are', () => {
+    const no = { ok: false, sha1: '' };
+    expect(explainRom(new Uint8Array(128 * 1024), no, 'Pokemon Emerald.sav')).toMatch(/save file \(128 KB\), not the game/);
+    expect(explainRom(new Uint8Array(64 * 1024), no, 'anything.bin')).toMatch(/save file \(64 KB\)/);
+    expect(explainRom(new Uint8Array(3 * 1024 * 1024), no, 'Pokemon Emerald.ss1')).toMatch(/save state \(3\.0 MB\)/);
+    expect(explainRom(new Uint8Array(32 * 1024 * 1024), no, 'game.gba')).toMatch(/32 MB: a different game, or Emerald padded/);
+    expect(explainRom(new Uint8Array(9), no, 'notes.txt')).toMatch(/isn't a ROM/);
   });
 });

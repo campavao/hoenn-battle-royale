@@ -55,7 +55,7 @@ export async function unpackRom(bytes: Uint8Array): Promise<Unpacked> {
       entries.find((e) => e.size === GBA_SIZE) ??
       (entries.length === 1 ? entries[0] : undefined);
     if (!pick) {
-      return { ok: false, reason: entries.length ? 'That zip has no 16 MiB .gba file in it.' : "That zip didn't open. Unzip it and pick the .gba inside." };
+      return { ok: false, reason: entries.length ? 'That zip has no 16 MB .gba file in it. Unzip it and check what is inside.' : "That zip didn't open. Unzip it and pick the .gba inside." };
     }
     if (pick.method !== 0 && pick.method !== 8) return { ok: false, reason: "That zip is packed in a way the browser can't open. Unzip it and pick the .gba inside." };
     const local = pick.local;
@@ -93,18 +93,29 @@ export function romProblem(bytes: Uint8Array, check: EmeraldCheck): 'size' | 'ga
   return String.fromCharCode(...bytes.subarray(0xac, 0xb0)) !== 'BPEE' ? 'game' : 'changed';
 }
 
-/** A failed check said so a player knows what to do next. */
-export function explainRom(bytes: Uint8Array, check: EmeraldCheck): string {
+/** The ROM's size as a player sees it in a file picker. */
+const GOOD_SIZE = 'exactly 16 MB (16,777,216 bytes)';
+
+/** A failed check said so a player knows what to do next. `name` is the file's, or the
+ *  entry's inside its zip: the wrong-size cases are told apart by it and by the size (the
+ *  newcomer funnel, 12-21: fourteen of twenty-two rejections were a size, with nothing said
+ *  about what the file was). */
+export function explainRom(bytes: Uint8Array, check: EmeraldCheck, name = ''): string {
   if (check.ok) return '';
   if (bytes.length !== GBA_SIZE) {
-    if (bytes.length < 1024) return "That file is empty or isn't a ROM. Pick the 16 MiB Pokemon Emerald .gba.";
-    return `That file is ${(bytes.length / 1024 / 1024).toFixed(1)} MiB; the Emerald ROM is exactly 16 MiB. Pick the original .gba.`;
+    const size = bytes.length < 1024 * 1024 ? `${Math.max(1, Math.round(bytes.length / 1024))} KB` : `${(bytes.length / 1024 / 1024).toFixed(1)} MB`;
+    if (bytes.length < 1024) return `That file is empty or isn't a ROM. Pick the Pokemon Emerald .gba: ${GOOD_SIZE}.`;
+    if (/\.(sav|sa\d|srm|fla|eep|dsv)$/i.test(name) || bytes.length <= 256 * 1024) return `That's a save file (${size}), not the game. Pick the Pokemon Emerald .gba itself: ${GOOD_SIZE}.`;
+    if (/\.(ss\d|st\d|sgm|mgba|state)$/i.test(name)) return `That's an emulator save state (${size}), not the game. Pick the Pokemon Emerald .gba itself: ${GOOD_SIZE}.`;
+    if (bytes.length === 2 * GBA_SIZE) return `That file is 32 MB: a different game, or Emerald padded to twice its size. The Emerald ROM is ${GOOD_SIZE}.`;
+    if (bytes.length < GBA_SIZE) return `That file is ${size}, a trimmed or partial copy. The Emerald ROM is ${GOOD_SIZE}: pick a full .gba.`;
+    return `That file is ${size}; the Emerald ROM is ${GOOD_SIZE}. Pick the original .gba.`;
   }
   const code = String.fromCharCode(...bytes.subarray(0xac, 0xb0));
   if (code !== 'BPEE') {
-    const name = OTHER_GAMES[code];
-    if (name?.startsWith('the ')) return `That's ${name}. This plays on the US/English Pokemon Emerald.`;
-    return name ? `That's ${name}. This plays on Pokemon Emerald (US).` : "That isn't Pokemon Emerald. Pick the US Pokemon Emerald .gba.";
+    const game = OTHER_GAMES[code];
+    if (game?.startsWith('the ')) return `That's ${game}. This plays on the US/English Pokemon Emerald.`;
+    return game ? `That's ${game}. This plays on Pokemon Emerald (US).` : "That isn't Pokemon Emerald. Pick the US Pokemon Emerald .gba.";
   }
-  return "That's Emerald, but a changed copy (a ROM hack, or patched or saved over). This needs the original, unmodified US Emerald.";
+  return "That's Emerald, but a changed copy: a ROM hack, a pre-patched ROM, or one saved over by an emulator. This needs the original, unmodified US Emerald.";
 }
