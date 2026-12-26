@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-26T21:10:15.937Z",
+ "readAt": "2026-12-26T21:25:18.664Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "KRBA9W",
    "at": "2026-12-26T21:08:47.228Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-26T21:14:14.734Z",
+   "secs": 328,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,7 +30,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -42943,6 +42942,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-26T21:14:14.734Z",
+   "code": "KRBA9W",
+   "v": "b49b064",
+   "watched": 15,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 322,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-23T05:35:22.206Z",
    "code": "26CPYS",
