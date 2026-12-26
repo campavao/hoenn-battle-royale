@@ -1,12 +1,58 @@
 {
- "readAt": "2026-12-26T23:25:33.145Z",
+ "readAt": "2026-12-26T23:40:35.480Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
+   "code": "7Q6Z3U",
+   "at": "2026-12-26T23:31:47.053Z",
+   "end": "2026-12-26T23:33:45.824Z",
+   "secs": 119,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "UMJV4H",
+   "at": "2026-12-26T23:26:57.584Z",
+   "end": "2026-12-26T23:31:22.091Z",
+   "secs": 265,
+   "door": "open",
+   "mode": "host",
+   "humans": 2,
+   "together": 2,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-26T23:27:32.184Z",
+     "how": "code"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-26T23:27:33.156Z",
+     "mode": "host",
+     "trainers": 2,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
    "code": "DP9FEZ",
    "at": "2026-12-26T23:11:41.247Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-26T23:26:55.448Z",
+   "secs": 914,
    "door": "open",
    "mode": "host",
    "humans": 2,
@@ -31,10 +77,9 @@
      "mode": "host",
      "trainers": 2,
      "watching": 0,
-     "secs": null
+     "secs": 850
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -43115,6 +43160,62 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-26T23:31:22.090Z",
+   "code": "UMJV4H",
+   "v": "b49b064",
+   "watched": 1,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 228,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-26T23:31:04.114Z",
+   "code": "UMJV4H",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 210,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-26T23:26:11.404Z",
+   "code": "DP9FEZ",
+   "v": "b49b064",
+   "watched": 214,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 216,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-26T23:26:11.374Z",
+   "code": "DP9FEZ",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 849,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-26T23:08:43.029Z",
    "code": "7RN9T2",
