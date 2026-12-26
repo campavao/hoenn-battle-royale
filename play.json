@@ -1,7 +1,23 @@
 {
- "readAt": "2026-12-26T23:40:35.480Z",
+ "readAt": "2026-12-26T23:55:38.091Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "9ZAMRY",
+   "at": "2026-12-26T23:43:08.602Z",
+   "end": "2026-12-26T23:43:48.979Z",
+   "secs": 40,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "7Q6Z3U",
    "at": "2026-12-26T23:31:47.053Z",
@@ -42833,14 +42849,14 @@
   {
    "id": "d644c79a",
    "first": "2026-11-21T12:26:53.188Z",
-   "last": "2026-12-26T22:54:14.578Z",
+   "last": "2026-12-26T23:43:05.983Z",
    "since": "2026-11-16",
    "versions": [
     "world-8bf416d6",
     "world-50f48803"
    ],
    "solo": 2,
-   "checkins": 13,
+   "checkins": 14,
    "v": "world-50f48803"
   },
   {
