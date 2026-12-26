@@ -1,7 +1,38 @@
 {
- "readAt": "2026-12-26T19:09:51.630Z",
+ "readAt": "2026-12-26T21:10:15.937Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "KRBA9W",
+   "at": "2026-12-26T21:08:47.228Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-26T21:08:47.228Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-26T21:08:52.261Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "6AV4VC",
    "at": "2026-12-26T18:55:39.180Z",
@@ -60372,6 +60403,14 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-26T21:08:52.501Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-26T21:07:38.383Z",
+   "step": "rom"
+  },
   {
    "t": "2026-12-26T18:49:29.266Z",
    "step": "ask"
