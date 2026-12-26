@@ -1,7 +1,42 @@
 {
- "readAt": "2026-12-26T22:10:22.487Z",
+ "readAt": "2026-12-26T22:55:28.337Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "7RN9T2",
+   "at": "2026-12-26T22:54:09.737Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "host",
+   "humans": 2,
+   "together": 2,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-26T22:54:40.267Z",
+     "how": "code"
+    }
+   ],
+   "versions": [
+    "world-50f48803"
+   ],
+   "installs": [
+    "d644c79a"
+   ],
+   "played": [
+    {
+     "t": "2026-12-26T22:54:47.691Z",
+     "mode": "host",
+     "trainers": 2,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "2EP3MR",
    "at": "2026-12-26T22:05:10.667Z",
@@ -42719,14 +42754,14 @@
   {
    "id": "d644c79a",
    "first": "2026-11-21T12:26:53.188Z",
-   "last": "2026-12-24T10:20:16.737Z",
+   "last": "2026-12-26T22:54:14.578Z",
    "since": "2026-11-16",
    "versions": [
     "world-8bf416d6",
     "world-50f48803"
    ],
    "solo": 2,
-   "checkins": 12,
+   "checkins": 13,
    "v": "world-50f48803"
   },
   {
