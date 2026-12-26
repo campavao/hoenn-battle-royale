@@ -1,7 +1,39 @@
 {
- "readAt": "2026-12-26T18:54:48.814Z",
+ "readAt": "2026-12-26T19:09:51.630Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "6AV4VC",
+   "at": "2026-12-26T18:55:39.180Z",
+   "end": "2026-12-26T18:55:40.450Z",
+   "secs": 1,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "VJENRN",
+   "at": "2026-12-26T18:55:33.885Z",
+   "end": "2026-12-26T18:55:36.191Z",
+   "secs": 2,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "PT3FXY",
    "at": "2026-12-26T07:45:28.815Z",
