@@ -1,7 +1,37 @@
 {
- "readAt": "2026-12-27T17:57:56.979Z",
+ "readAt": "2026-12-27T18:12:59.420Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "WEC79S",
+   "at": "2026-12-27T18:00:29.059Z",
+   "end": "2026-12-27T18:08:00.498Z",
+   "secs": 451,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-27T18:00:29.059Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-27T18:00:45.912Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "574HDQ",
    "at": "2026-12-27T07:34:51.143Z",
@@ -43207,6 +43237,20 @@
  ],
  "jank": [
   {
+   "t": "2026-12-27T18:04:18.856Z",
+   "code": "WEC79S",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 212,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-27T07:45:12.842Z",
    "code": "574HDQ",
    "v": "b49b064",
@@ -60792,6 +60836,14 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-27T18:00:47.494Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-27T17:59:39.937Z",
+   "step": "rom"
+  },
   {
    "t": "2026-12-27T17:55:58.457Z",
    "step": "bad-size"
