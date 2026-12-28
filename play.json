@@ -1,7 +1,83 @@
 {
- "readAt": "2026-12-28T15:15:42.698Z",
+ "readAt": "2026-12-28T21:08:23.411Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "6QFYRQ",
+   "at": "2026-12-28T20:42:43.246Z",
+   "end": "2026-12-28T21:00:31.377Z",
+   "secs": 1068,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-28T20:42:43.246Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-28T20:42:45.728Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 1033
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "DGQA27",
+   "at": "2026-12-28T19:34:19.441Z",
+   "end": "2026-12-28T19:34:21.505Z",
+   "secs": 2,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "5EXMVH",
+   "at": "2026-12-28T19:15:07.303Z",
+   "end": "2026-12-28T19:32:54.694Z",
+   "secs": 1067,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-28T19:15:07.303Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-28T19:15:10.984Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": 1027
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "ZSSB77",
    "at": "2026-12-28T14:58:30.615Z",
@@ -43514,6 +43590,34 @@
  ],
  "jank": [
   {
+   "t": "2026-12-28T20:59:58.366Z",
+   "code": "6QFYRQ",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 3,
+   "longest": 1,
+   "checks": 1032,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-28T19:32:18.530Z",
+   "code": "5EXMVH",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 3,
+   "longest": 5,
+   "checks": 1027,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-28T15:09:08.846Z",
    "code": "ZSSB77",
    "v": "b49b064",
@@ -61183,6 +61287,14 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-28T20:23:17.208Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-28T20:23:14.524Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-28T14:25:50.313Z",
    "step": "match"
