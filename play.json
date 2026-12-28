@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-28T13:45:21.858Z",
+ "readAt": "2026-12-28T14:00:24.799Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "UFBSF9",
    "at": "2026-12-28T13:43:28.778Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-28T13:59:30.759Z",
+   "secs": 962,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -27,10 +27,9 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 926
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -43267,6 +43266,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-28T13:58:58.117Z",
+   "code": "UFBSF9",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 6,
+   "longest": 1,
+   "checks": 925,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-27T18:04:18.856Z",
    "code": "WEC79S",
