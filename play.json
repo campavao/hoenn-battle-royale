@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-28T15:00:39.282Z",
+ "readAt": "2026-12-28T15:15:42.698Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
    "code": "ZSSB77",
    "at": "2026-12-28T14:58:30.615Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-28T15:09:08.846Z",
+   "secs": 638,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -30,7 +30,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -43514,6 +43513,20 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-28T15:09:08.846Z",
+   "code": "ZSSB77",
+   "v": "b49b064",
+   "watched": 9,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 577,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-28T14:48:02.065Z",
    "code": "GUNAD4",
