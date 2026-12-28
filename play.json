@@ -1,12 +1,106 @@
 {
- "readAt": "2026-12-28T14:45:33.724Z",
+ "readAt": "2026-12-28T15:00:39.282Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
-   "code": "GUNAD4",
-   "at": "2026-12-28T14:33:04.871Z",
+   "code": "ZSSB77",
+   "at": "2026-12-28T14:58:30.615Z",
    "end": null,
    "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-28T14:58:30.615Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-28T14:59:30.730Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "EFFFNU",
+   "at": "2026-12-28T14:55:30.782Z",
+   "end": "2026-12-28T14:56:28.457Z",
+   "secs": 58,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-28T14:55:30.782Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "5SD954",
+   "at": "2026-12-28T14:54:20.876Z",
+   "end": "2026-12-28T14:54:54.536Z",
+   "secs": 34,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-28T14:54:20.876Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "Y7UNKQ",
+   "at": "2026-12-28T14:52:46.026Z",
+   "end": "2026-12-28T14:53:06.420Z",
+   "secs": 20,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-28T14:52:46.026Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
+   "code": "GUNAD4",
+   "at": "2026-12-28T14:33:04.871Z",
+   "end": "2026-12-28T14:48:28.890Z",
+   "secs": 924,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -27,17 +121,16 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
-     "secs": null
+     "secs": 895
     }
    ],
-   "live": true,
    "exact": true
   },
   {
    "code": "CGU3EH",
    "at": "2026-12-28T14:24:00.579Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-28T14:46:27.114Z",
+   "secs": 1347,
    "door": "open",
    "mode": "quick",
    "humans": 2,
@@ -62,10 +155,9 @@
      "mode": "quick",
      "trainers": 2,
      "watching": 0,
-     "secs": null
+     "secs": 1200
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -43422,6 +43514,34 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-28T14:48:02.065Z",
+   "code": "GUNAD4",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 2,
+   "longest": 1,
+   "checks": 895,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-28T14:45:49.939Z",
+   "code": "CGU3EH",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 1,
+   "longest": 1,
+   "checks": 1199,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-28T14:14:34.646Z",
    "code": "HMHENA",
