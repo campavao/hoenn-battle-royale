@@ -1,12 +1,33 @@
 {
- "readAt": "2026-12-29T03:40:00.824Z",
+ "readAt": "2026-12-29T03:55:03.577Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
+   "code": "YN4KPG",
+   "at": "2026-12-29T03:52:51.202Z",
+   "end": "2026-12-29T03:52:53.091Z",
+   "secs": 2,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-29T03:52:51.202Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
+  {
    "code": "AB7TJB",
    "at": "2026-12-29T03:26:53.096Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-29T03:52:42.750Z",
+   "secs": 1550,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -37,7 +58,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
