@@ -1,10 +1,10 @@
 {
- "readAt": "2026-12-29T00:38:37.040Z",
+ "readAt": "2026-12-29T00:53:39.935Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
   {
-   "code": "TPCGBJ",
-   "at": "2026-12-29T00:29:20.431Z",
+   "code": "36XJMS",
+   "at": "2026-12-29T00:49:42.223Z",
    "end": null,
    "secs": null,
    "door": "open",
@@ -13,6 +13,37 @@
    "together": 1,
    "spectators": 0,
    "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-29T00:49:42.223Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-29T00:49:43.166Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
+  {
+   "code": "TPCGBJ",
+   "at": "2026-12-29T00:29:20.431Z",
+   "end": "2026-12-29T00:49:37.206Z",
+   "secs": 1217,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 2,
    "joins": [
     {
      "t": "2026-12-29T00:29:20.431Z",
@@ -27,10 +58,16 @@
      "mode": "quick",
      "trainers": 1,
      "watching": 0,
+     "secs": 1162
+    },
+    {
+     "t": "2026-12-29T00:49:13.082Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
@@ -43650,6 +43687,48 @@
   }
  ],
  "jank": [
+  {
+   "t": "2026-12-29T00:49:48.398Z",
+   "code": "36XJMS",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 5,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-29T00:49:37.206Z",
+   "code": "TPCGBJ",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 23,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
+   "t": "2026-12-29T00:48:43.942Z",
+   "code": "TPCGBJ",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 1161,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
   {
    "t": "2026-12-29T00:29:18.224Z",
    "code": "65H6XS",
