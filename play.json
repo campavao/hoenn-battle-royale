@@ -1,7 +1,33 @@
 {
- "readAt": "2026-12-31T01:03:19.841Z",
+ "readAt": "2026-12-31T02:18:25.348Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "AU3T7R",
+   "at": "2026-12-31T02:07:40.541Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-31T02:07:50.580Z",
+     "mode": "host",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "M8WGP8",
    "at": "2026-12-29T22:12:53.973Z",
@@ -43877,6 +43903,20 @@
  ],
  "jank": [
   {
+   "t": "2026-12-31T02:08:13.666Z",
+   "code": "AU3T7R",
+   "v": "b49b064",
+   "watched": 0,
+   "snaps": 0,
+   "cam": 0,
+   "lost": 0,
+   "stalls": 0,
+   "longest": 0,
+   "checks": 22,
+   "drifts": 0,
+   "deploy": "596bbedd"
+  },
+  {
    "t": "2026-12-29T22:29:05.715Z",
    "code": "M8WGP8",
    "v": "b49b064",
@@ -61700,6 +61740,22 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-31T02:07:50.729Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-31T02:07:29.546Z",
+   "step": "rom"
+  },
+  {
+   "t": "2026-12-31T02:05:17.984Z",
+   "step": "ask"
+  },
+  {
+   "t": "2026-12-31T02:04:48.545Z",
+   "step": "landing"
+  },
   {
    "t": "2026-12-31T00:53:21.757Z",
    "step": "ask"
