@@ -1,7 +1,58 @@
 {
- "readAt": "2026-12-31T22:08:17.321Z",
+ "readAt": "2026-12-31T22:24:58.378Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "W836AS",
+   "at": "2026-12-31T22:09:34.556Z",
+   "end": "2026-12-31T22:11:33.652Z",
+   "secs": 119,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2026-12-31T22:09:34.556Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2026-12-31T22:09:42.745Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
+  {
+   "code": "FBA9AE",
+   "at": "2026-12-31T22:09:04.157Z",
+   "end": "2026-12-31T22:09:21.599Z",
+   "secs": 17,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [
+    {
+     "t": "2026-12-31T22:09:04.157Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": []
+  },
   {
    "code": "N8ARKR",
    "at": "2026-12-31T17:30:48.904Z",
@@ -61862,6 +61913,14 @@
   }
  ],
  "seen": [
+  {
+   "t": "2026-12-31T22:09:43.028Z",
+   "step": "match"
+  },
+  {
+   "t": "2026-12-31T22:08:49.363Z",
+   "step": "rom"
+  },
   {
    "t": "2026-12-31T22:02:05.017Z",
    "step": "ask"
