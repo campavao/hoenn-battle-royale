@@ -1,7 +1,37 @@
 {
- "readAt": "2027-01-01T02:10:15.314Z",
+ "readAt": "2027-01-01T02:25:17.581Z",
  "from": "2026-09-16T22:07:57.080Z",
  "sessions": [
+  {
+   "code": "NSRQFZ",
+   "at": "2027-01-01T02:10:23.397Z",
+   "end": "2027-01-01T02:11:36.786Z",
+   "secs": 73,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [
+    {
+     "t": "2027-01-01T02:10:23.397Z",
+     "how": "quick"
+    }
+   ],
+   "versions": [],
+   "installs": [],
+   "played": [
+    {
+     "t": "2027-01-01T02:10:25.912Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "exact": true
+  },
   {
    "code": "4TX9QF",
    "at": "2026-12-31T23:06:33.608Z",
@@ -61943,6 +61973,14 @@
   }
  ],
  "seen": [
+  {
+   "t": "2027-01-01T02:10:26.198Z",
+   "step": "match"
+  },
+  {
+   "t": "2027-01-01T02:10:20.073Z",
+   "step": "rom"
+  },
   {
    "t": "2027-01-01T02:09:56.275Z",
    "step": "ask"
